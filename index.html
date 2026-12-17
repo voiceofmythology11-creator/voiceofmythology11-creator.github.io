@@ -1,305 +1,44 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore the Ramayana, Mahabharata, Puranas, Itihasas and timeless Indian spiritual wisdom at Voice of Mythology.">
-<title>Voice of Mythology | Ancient Stories & Timeless Wisdom</title>
-
-<style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  font-family: Georgia, serif;
-  background: #f5eddb;
-  color: #35251b;
-  line-height: 1.7;
-}
-
-header {
-  background: #382319;
-  color: #f3d69b;
-  text-align: center;
-  padding: 38px 15px;
-  border-bottom: 4px solid #b68a43;
-}
-
-header h1 {
-  font-size: clamp(27px, 5vw, 44px);
-  letter-spacing: 3px;
-}
-
-header p {
-  font-style: italic;
-  margin-top: 8px;
-  color: #e4c994;
-}
-
-nav {
-  background: #60402b;
-  padding: 14px;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 22px;
-}
-
-nav a {
-  color: #fff1d1;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-nav a:hover { color: #e9bd67; }
-
-.hero {
-  text-align: center;
-  padding: 90px 20px;
-  background: linear-gradient(120deg, #e8d7b5, #f8f0df, #d9bd8b);
-}
-
-.hero h2 {
-  font-size: clamp(27px, 5vw, 43px);
-  color: #59351f;
-  margin-bottom: 15px;
-}
-
-.hero p {
-  max-width: 650px;
-  margin: auto;
-  font-size: 17px;
-}
-
-.button {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 12px 27px;
-  background: #70452a;
-  color: white;
-  text-decoration: none;
-  border-radius: 4px;
-}
-
-section {
-  max-width: 1100px;
-  margin: auto;
-  padding: 55px 20px;
-}
-
-.section-title {
-  text-align: center;
-  font-size: 30px;
-  color: #744625;
-  margin-bottom: 30px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 22px;
-}
-
-.card {
-  background: #fffaf0;
-  border: 1px solid #d8c29a;
-  padding: 25px;
-  border-radius: 7px;
-  transition: transform .2s;
-}
-
-.card:hover { transform: translateY(-4px); }
-
-.card h3 {
-  color: #774722;
-  margin-bottom: 12px;
-}
-
-.card a {
-  color: #96652d;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.card p { margin-bottom: 14px; }
-
-.intro {
-  text-align: center;
-  max-width: 800px;
-  margin: auto;
-}
-
-footer {
-  background: #382319;
-  color: #e8d5ad;
-  text-align: center;
-  padding: 35px 15px;
-}
-
-footer a {
-  color: #f2d18e;
-  text-decoration: none;
-  margin: 0 8px;
-}
-
-@media(max-width: 600px) {
-  nav { gap: 12px; }
-  nav a { font-size: 12px; }
-  .hero { padding: 60px 18px; }
-}
-</style>
-</head>
-
-<body>
-
-<header>
-  <h1>VOICE OF MYTHOLOGY</h1>
-  <p>Discover the Stories. Understand the Wisdom.</p>
-</header>
-
-<nav>
-  <a href="#home">Home</a>
-  <a href="#ramayana">Ramayana</a>
-  <a href="#mahabharata">Mahabharata</a>
-  <a href="#puranas">Puranas</a>
-  <a href="#itihasas">Itihasas</a>
-  <a href="#about">About Us</a>
-</nav>
-
-<div class="hero" id="home">
-  <h2>Explore the Eternal Wisdom of India</h2>
-  <p>
-    Journey through ancient Indian epics, sacred Puranas,
-    divine stories and spiritual teachings.
-    Discover timeless wisdom and the stories that
-    shaped Indian culture and tradition.
-  </p>
-  <a class="button" href="#collections">Explore Our Collections</a>
-</div>
-
-<section id="collections">
-  <h2 class="section-title">Explore Our Collections</h2>
-
-  <div class="cards">
-
-    <div class="card" id="ramayana">
-      <h3>శ్రీమద్రామాయణం</h3>
-      <p>Discover the complete journey of Lord Rama through the seven Kandas.</p>
-      <a href="#ramayana-kandas">Explore Ramayana →</a>
-    </div>
-
-    <div class="card" id="mahabharata">
-      <h3>మహాభారతం</h3>
-      <p>Explore the great epic of the Pandavas, Kauravas, Krishna and Dharma.</p>
-      <a href="#mahabharata-parvas">Explore Mahabharata →</a>
-    </div>
-
-    <div class="card" id="puranas">
-      <h3>పురాణాలు</h3>
-      <p>Explore the sacred stories of the gods, goddesses, sages and creation.</p>
-      <a href="#puranas-list">Explore Puranas →</a>
-    </div>
-
-    <div class="card" id="itihasas">
-      <h3>ఇతిహాసాలు</h3>
-      <p>Discover India's great traditional epics and their timeless teachings.</p>
-      <a href="#about">Discover More →</a>
-    </div>
-
-  </div>
-</section>
-
-<section id="ramayana-kandas">
-  <h2 class="section-title">The Seven Kandas of Ramayana</h2>
-  <div class="cards">
-    
-<div class="card">
-  <h3>Bala Kanda</h3>
-  <p>The birth and childhood of Lord Rama.</p>
-  <a href="bala-kanda-telugu.html">
-    Read Complete Bala Kanda →
-  </a>
-</div>
-
-   
-<div class="card">
-    <h3>Ayodhya Kanda | అయోధ్యాకాండ</h3>
-    <p>Rama's exile, Bharata's devotion and the events in Ayodhya.</p>
-    <a href="ayodhya-kanda.html">Read Complete Ayodhya Kanda →</a>
-</div>
-
-<div class="card">
-    <h3>Aranya Kanda | అరణ్యకాండ</h3>
-    <p>Rama's forest journey, Surpanakha and Sita's abduction.</p>
-    <a href="aranya-kanda.html">Read Complete Aranya Kanda →</a>
-</div>
-
-<div class="card">
-    <h3>Kishkindha Kanda | కిష్కింధాకాండ</h3>
-    <p>Rama's friendship with Sugriva, Hanuman's introduction and the search for Sita.</p>
-    <a href="kishkindha-kanda.html">Read Complete Kishkindha Kanda →</a>
-</div>
-
-<div class="card">
-    <h3>Sundara Kanda | సుందరకాండ</h3>
-    <p>Hanuman's journey to Lanka, meeting with Sita and Lanka Dahanam.</p>
-    <a href="sundara-kanda.html">Read Complete Sundara Kanda →</a>
-</div>
-
-<div class="card">
-    <h3>Yuddha Kanda | యుద్ధకాండ</h3>
-    <p>Rama Setu, the great battle in Lanka and Ravana's defeat.</p>
-    <a href="yuddha-kanda.html">Read Complete Yuddha Kanda →</a>
-</div>
-
-<div class="card">
-    <h3>Uttara Kanda | ఉత్తరకాండ</h3>
-    <p>Rama Rajyam, Lava and Kusha and the concluding events of Ramayana.</p>
-    <a href="uttara-kanda.html">Read Complete Uttara Kanda →</a>
-</div>
-
-  </div>
-</section>
-
-<section id="mahabharata-parvas">
-  <h2 class="section-title">Mahabharata – The Great Epic</h2>
-  <div class="intro">
-    <p>Explore the eighteen Parvas of the Mahabharata,
-    from Adi Parva to Svargarohana Parva, and discover
-    the teachings of Dharma, Karma and Bhagavad Gita.</p>
-  </div>
-</section>
-
-<section id="puranas-list">
-  <h2 class="section-title">The Eighteen Mahapuranas</h2>
-  <div class="cards">
-    <div class="card"><h3>Bhagavata Purana</h3></div>
-    <div class="card"><h3>Vishnu Purana</h3></div>
-    <div class="card"><h3>Shiva Purana</h3></div>
-    <div class="card"><h3>Markandeya Purana</h3></div>
-    <div class="card"><h3>Skanda Purana</h3></div>
-    <div class="card"><h3>Garuda Purana</h3></div>
-  </div>
-</section>
-
-<section id="about">
-  <h2 class="section-title">About Voice of Mythology</h2>
-  <div class="intro">
-    <p>
-      Voice of Mythology is dedicated to sharing the
-      timeless stories, wisdom and spiritual heritage
-      of Indian mythology. Our aim is to make ancient
-      scriptures and traditional stories accessible
-      through simple and engaging storytelling.
-    </p>
-  </div>
-</section>
-
-<footer>
-  <h3>VOICE OF MYTHOLOGY</h3>
-  <p>Preserving Stories. Sharing Wisdom.</p>
-  <p>© 2026 Voice of Mythology. All rights reserved.</p>
-</footer>
-
-</body>
-</html>
+<!DOCTYPE html><html lang="te"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Voice of Mythology – రామాయణం, మహాభారతం, అష్టాదశ పురాణాలు మరియు భారతీయ ఇతిహాసాల తెలుగు కథలు."><title>Voice of Mythology | భారతీయ ఇతిహాసాలు మరియు పురాణాలు</title><style>
+:root{--ink:#382719;--gold:#b68a43;--paper:#f5eddb;--card:#fffaf0}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif Telugu","Noto Sans Telugu",Georgia,serif;line-height:1.9}
+header{background:linear-gradient(135deg,#2e1b13,#573922);color:#f3d69b;text-align:center;padding:38px 16px;border-bottom:5px solid var(--gold)}
+header h1{font-size:clamp(28px,5vw,44px);margin:8px}nav{position:sticky;top:0;background:#60402b;padding:12px;text-align:center}
+nav a{color:#fff1d1;text-decoration:none;margin:0 9px;font:14px Arial}.hero{text-align:center;padding:36px 18px;background:linear-gradient(120deg,#e8d7b5,#fff8e9,#d9bd8b)}
+.wrap{max-width:1120px;margin:auto;padding:24px 16px 60px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:15px}
+.card{display:block;background:var(--card);border:1px solid #ddc99e;border-radius:10px;padding:18px;color:var(--ink);text-decoration:none}
+.card h3{color:#79502b;margin:0 0 8px}.card p{margin:0;font-size:15px}.section{margin:32px 0}.section h2{color:#6b4528;border-bottom:2px solid #d8bd8b;padding-bottom:8px}
+.note{background:#f1e4c9;border-left:4px solid var(--gold);padding:14px;border-radius:5px}footer{background:#382319;color:#ead7b5;text-align:center;padding:25px}
+</style></head><body>
+<header><div>VOICE OF MYTHOLOGY</div><h1>వాయిస్ ఆఫ్ మైథాలజీ</h1><p>Discover the Stories. Understand the Wisdom.</p></header>
+<nav><a href="#ramayana">రామాయణం</a><a href="#mahabharatam">మహాభారతం</a><a href="puranas.html">పురాణాలు</a><a href="itihasas.html">ఇతిహాసాలు</a></nav>
+<div class="hero"><h2>భారతీయ కథలు • శాశ్వత జ్ఞానం</h2><p>రామాయణం, మహాభారతం, అష్టాదశ మహాపురాణాలు మరియు భారతీయ ఆధ్యాత్మిక సంప్రదాయాల కథలను సరళమైన తెలుగులో తెలుసుకోండి.</p></div>
+<main class="wrap">
+<section class="section" id="ramayana"><h2>శ్రీమద్రామాయణం – ఏడు కాండాలు</h2><div class="grid"><a class="card" href="bala-kanda-telugu.html"><h3>బాలకాండ</h3><p>రాముని జననం, విశ్వామిత్రునితో ప్రయాణం, సీతాస్వయంవరం.</p></a>
+<a class="card" href="ayodhya-kanda.html"><h3>అయోధ్యాకాండ</h3><p>పట్టాభిషేక ఏర్పాట్లు, కైకేయి వరాలు, రాముని వనవాసం.</p></a>
+<a class="card" href="aranya-kanda.html"><h3>అరణ్యకాండ</h3><p>దండకారణ్య జీవితం, ఋషుల రక్షణ, సీతాపహరణం.</p></a>
+<a class="card" href="kishkindha-kanda.html"><h3>కిష్కింధాకాండ</h3><p>హనుమంతునితో కలయిక, సుగ్రీవ స్నేహం, సీతాన్వేషణ.</p></a>
+<a class="card" href="sundara-kanda.html"><h3>సుందరకాండ</h3><p>హనుమంతుని లంకాయాత్ర, సీతాదేవి దర్శనం, లంకాదహనం.</p></a>
+<a class="card" href="yuddha-kanda.html"><h3>యుద్ధకాండ</h3><p>సేతుబంధం, లంకాయుద్ధం, రావణవధ.</p></a>
+<a class="card" href="uttara-kanda.html"><h3>ఉత్తరకాండ</h3><p>రామరాజ్యం, ఉత్తరకాండలోని తరువాతి సంఘటనలు.</p></a></div></section>
+<section class="section" id="mahabharatam"><h2>మహాభారతం – అష్టాదశ పర్వాలు</h2><p><a href="mahabharatam.html">మహాభారతం పరిచయం →</a></p><div class="grid"><a class="card" href="adi-parva.html"><h3>ఆదిపర్వం</h3><p>కురు వంశ చరిత్ర, పాండవ–కౌరవుల జననం, ద్రౌపది స్వయంవరం.</p></a>
+<a class="card" href="sabha-parva.html"><h3>సభాపర్వం</h3><p>ఇంద్రప్రస్థం, రాజసూయం, జూదసభ.</p></a>
+<a class="card" href="vana-parva.html"><h3>వనపర్వం</h3><p>అరణ్యవాసం, తీర్థయాత్రలు, ఉపాఖ్యానాలు.</p></a>
+<a class="card" href="virata-parva.html"><h3>విరాటపర్వం</h3><p>అజ్ఞాతవాసం, విరాటరాజు కొలువులో పాండవులు.</p></a>
+<a class="card" href="udyoga-parva.html"><h3>ఉద్యోగపర్వం</h3><p>శాంతి ప్రయత్నాలు, రాయబారాలు, యుద్ధ సిద్ధత.</p></a>
+<a class="card" href="bhishma-parva.html"><h3>భీష్మపర్వం</h3><p>కురుక్షేత్ర యుద్ధారంభం, భగవద్గీత, భీష్ముని సేనాధిపత్యం.</p></a>
+<a class="card" href="drona-parva.html"><h3>ద్రోణపర్వం</h3><p>ద్రోణుని సేనాధిపత్యం, అభిమన్యుని వీరమరణం.</p></a>
+<a class="card" href="karna-parva.html"><h3>కర్ణపర్వం</h3><p>కర్ణుని సేనాధిపత్యం, అర్జున–కర్ణుల యుద్ధం.</p></a>
+<a class="card" href="shalya-parva.html"><h3>శల్యపర్వం</h3><p>శల్యుని సేనాధిపత్యం, భీమ–దుర్యోధన గదాయుద్ధం.</p></a>
+<a class="card" href="sauptika-parva.html"><h3>సౌప్తికపర్వం</h3><p>రాత్రి దాడి, అశ్వత్థామ చర్యలు.</p></a>
+<a class="card" href="stri-parva.html"><h3>స్త్రీపర్వం</h3><p>యుద్ధానంతర విలాపం, గాంధారి దుఃఖం.</p></a>
+<a class="card" href="shanti-parva.html"><h3>శాంతిపర్వం</h3><p>రాజధర్మం, ఆపద్ధర్మం, మోక్షధర్మం.</p></a>
+<a class="card" href="anushasana-parva.html"><h3>అనుశాసనపర్వం</h3><p>దానం, ధర్మం, ఆచారాలపై ఉపదేశాలు.</p></a>
+<a class="card" href="ashvamedhika-parva.html"><h3>అశ్వమేధికపర్వం</h3><p>యుధిష్ఠిరుని అశ్వమేధయాగం, అర్జునుని యాత్ర.</p></a>
+<a class="card" href="ashramavasika-parva.html"><h3>ఆశ్రమవాసికపర్వం</h3><p>ధృతరాష్ట్రుడు, గాంధారి, కుంతి వానప్రస్థం.</p></a>
+<a class="card" href="mausala-parva.html"><h3>మౌసలపర్వం</h3><p>యాదవ వంశాంతం, ద్వారకలో పరిణామాలు.</p></a>
+<a class="card" href="mahaprasthanika-parva.html"><h3>మహాప్రస్థానికపర్వం</h3><p>పాండవుల చివరి మహాప్రస్థానం.</p></a>
+<a class="card" href="svargarohana-parva.html"><h3>స్వర్గారోహణపర్వం</h3><p>యుధిష్ఠిరుని చివరి పరీక్ష, స్వర్గారోహణం.</p></a></div></section>
+<section class="section" id="puranas"><h2>అష్టాదశ మహాపురాణాలు</h2><p>18 పురాణాల పరిచయాల కోసం <a href="puranas.html">ఇక్కడ క్లిక్ చేయండి</a>.</p></section>
+<section class="section" id="itihasas"><h2>ఇతిహాసాలు</h2><p>రామాయణం మరియు మహాభారతం – <a href="itihasas.html">ఇతిహాసాల విభాగం తెరవండి</a>.</p></section>
+<div class="note"><b>కంటెంట్ గమనిక:</b> కొత్త పురాణాలు మరియు మహాభారత పర్వాల పేజీలు ప్రస్తుతం పరిచయాలు, సంక్షిప్త సారాంశాలు మాత్రమే. పూర్తి అధ్యాయాల కథనాలను దశలవారీగా జోడించాలి. వివిధ పాఠాంతరాలు, అనువాదాల్లో భేదాలు ఉండవచ్చు.</div>
+</main><footer>VOICE OF MYTHOLOGY · ప్రాచీన కథలను పరిరక్షిస్తూ, శాశ్వత జ్ఞానాన్ని పంచుకుందాం.</footer></body></html>
